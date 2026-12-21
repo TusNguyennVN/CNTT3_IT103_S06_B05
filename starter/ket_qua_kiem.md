@@ -7,7 +7,7 @@ Trình duyệt và phiên bản (chrome://version hoặc edge://version): Chrome
 | Việc kiểm | Kết quả bạn thấy |
 |---|---|
 | `python kiem_tra.py` (số mục đạt) | 80/80 |
-| Trình kiểm W3C, tệp `index.html` (số lỗi, số cảnh báo) | 0 lỗi 0 cảnh báo |
+| Trình kiểm W3C, tệp `index.html` (số lỗi, số cảnh báo) | lỗi w3 |
 | Trình kiểm CSS của W3C, tệp `css/style.css` (số lỗi) | 0 lỗi 0 cảnh báo |
 | Tương phản chữ "Gửi tệp in" trên nút chính (tỷ lệ DevTools ghi) | ~10.42:1 (`#2a1846` trên `#ffc845`) |
 | Tương phản câu dẫn trong khối tiêu đề lớn (tỷ lệ DevTools ghi) | ~8.75:1 (`#e7dcf4` trên `#4b2a75`) |
